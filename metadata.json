@@ -1,0 +1,6 @@
+{
+  "name": "Pro Plus Smart Salon",
+  "description": "High-converting digital brand showcase and landing page for Dhanbad's premiere unisex smart salon in Shri Ram Plaza, Bank More.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
